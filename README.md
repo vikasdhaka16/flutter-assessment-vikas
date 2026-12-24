@@ -1,17 +1,38 @@
-# flutter_assignment
+# User Listing App
 
-A new Flutter project.
+This is a simple Flutter application that fetches users from an API and displays them in a list.
 
-## Getting Started
+## Features
+- Fetch users from REST API
+- Search users by name
+- View user details
+- Loading indicator while fetching data
+- Error message with retry option
 
-This project is a starting point for a Flutter application.
+## Technologies Used
+- Flutter
+- Dart
+- BLoC for state management
+- HTTP package for API calls
 
-A few resources to get you started if this is your first Flutter project:
+## API
+https://jsonplaceholder.typicode.com/users
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## How to Run
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Clone the repository.
+2. Open the project in VS Code or Android Studio.
+3. Run the following command:
+
+```bash
+flutter pub get
+```
+
+4. Start the app:
+
+```bash
+flutter run
+```
+
+## Author
+Vikas Dhaka
